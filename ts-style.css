@@ -1,0 +1,137 @@
+#ts-container {
+  max-width: 600px;
+  margin: auto;
+  background: #f0f8ff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.ts-form {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.ts-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.ts-form input, 
+.ts-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.ts-form button {
+  margin-top: 10px;
+  background: #0073aa;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ts-form button:hover {
+  background: #005f8c;
+}
+
+
+button.ts-like-btn:hover {
+    background: #10a9b7 !important;
+    border-radius: 10px;
+    color: #067fcb;
+}
+
+.ts-story {
+   display: flex;
+    align-items: flex-start;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #fff;
+}
+
+.ts-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #f3f5f7;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    border: 1px solid #9ccce8;
+    flex-shrink: 0;
+}
+
+.ts-body {
+    flex: 1;
+}
+.ts-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.ts-header strong {
+    font-weight: bold;
+}
+
+.ts-story p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.ts-like-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #666;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.ts-header strong {
+  font-size: 16px;
+  color: #333;
+}
+
+.ts-time {
+  font-size: 12px;
+  color: #777;
+}
+
+/* .ts-like-btn {
+  margin-top: 10px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #e63946;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+} */
+
+.ts-like-btn i {
+  color: #777;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.ts-like-btn:hover i {
+  transform: scale(1.2);
+}

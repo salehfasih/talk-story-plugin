@@ -3,7 +3,7 @@
  * Plugin Name: Talk Story AJAX
  * Description: A plugin to let visitors share stories with live AJAX updates, styled cards, and like button ❤️.
  * Version: 1.2
- * Author: Your Name
+ * Author: Saleh Fasih
  */
 
 if (!defined('ABSPATH'))
